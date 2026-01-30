@@ -1,18 +1,19 @@
 // arena.cpp
 #include <iostream>
-#include <iomanip>
-#include "entity.h"
+// #include <iomanip>
+// #include "entity.h"
 
 int main() {
     int round = 1;
-
+    std::string input = "";
     // Main Game Loop
     while(true) {
         std::cout << "What direction would you like to attack? ([L]eft, [R]ight, [U]p)" << std::endl;
-        std::cout << "Input:"
+        std::cout << "Input:";
         do {
-            // std::getline(cin, Player.attackDir);
-        } while (false);
+            std::getline(std::cin, input);
+            break;
+        } while (true);
         std::cout << "\nWhat direction would you like to guard?\n";
         round++;    
     };
